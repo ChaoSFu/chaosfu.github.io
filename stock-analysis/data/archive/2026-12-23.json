@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-23",
+  "market": {
+    "risk_on": false,
+    "broad_strength": 1.54,
+    "advice": "DEFENSE"
+  },
+  "industry_boards": [
+    {
+      "code": "BK1514",
+      "name": "水产养殖",
+      "type": "industry",
+      "ret": 0.0363,
+      "pop": -0.384697,
+      "persistence": 3,
+      "dispersion": 0.04815,
+      "breadth": 0.666667,
+      "score": 1.637172,
+      "stance": "STRONG_BUY",
+      "is_new": true,
+      "core_stocks": [
+        {
+          "code": "600467",
+          "name": "好当家",
+          "ret": 0.101,
+          "core": 1.507753
+        },
+        {
+          "code": "002069",
+          "name": "獐子岛",
+          "ret": 0.0222,
+          "core": -0.289778
+        },
+        {
+          "code": "300094",
+          "name": "国联水产",
+          "ret": -0.0144,
+          "core": -1.044828
+        }
+      ]
+    },
+    {
+      "code": "BK1443",
+      "name": "橡胶助剂",
+      "type": "industry",
+      "ret": 0.0334,
+      "pop": -0.414403,
+      "persistence": 3,
+      "dispersion": 0.0347,
+      "breadth": 0.5,
+      "score": 2.470268,
+      "stance": "STRONG_BUY",
+      "is_new": true,
+      "core_stocks": [
+        {
+          "code": "603650",
+          "name": "彤程新材",
+          "ret": 0.0674,
+          "core": 0.346655
+        },
+        {
+          "code": "300121",
+          "name": "阳谷华泰",
+          "ret": -0.002,
+          "core": -1.202685
+        }
+      ]
+    },
+    {
+      "code": "BK1559",
+      "name": "餐饮",
+      "type": "industry",
+      "ret": 0.0299,
+      "pop": -0.35499,
+      "persistence": 3,
+      "dispersion": 0.044137,
+      "breadth": 0.75,
+      "score": 1.356709,
+      "stance": "BUY",
+      "is_new": true,
+      "core_stocks": [
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "ret": 0.0287,
+          "core": 1.880785
+        },
+        {
+          "code": "605108",
+          "name": "同庆楼",
+          "ret": 0.1002,
+          "core": 0.604592
+        },
+        {
+          "code": "002186",
+          "name": "全 聚 德",
+          "ret": 0.0085,
+          "core": -0.767687
+        }
+      ]
+    },
+    {
+      "code": "BK1347",
+      "name": "纺织鞋类制造",
+      "type": "industry",
+      "ret": 0.0165,
+      "pop": -0.414403,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1260",
+      "name": "渔业",
+      "type": "industry",
+      "ret": 0.0144,
+      "pop": -0.35499,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1609",
+      "name": "城商行Ⅲ",
+      "type": "industry",
+      "ret": 0.0135,
+      "pop": 0.001485,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1611",
+      "name": "国有大型银行Ⅲ",
+      "type": "industry",
+      "ret": 0.0133,
+      "pop": -0.265871,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1283",
+      "name": "银行",
+      "type": "industry",
+      "ret": 0.0122,
+      "pop": 0.744143,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK0475",
+      "name": "银行Ⅱ",
+      "type": "industry",
+      "ret": 0.0122,
+      "pop": 0.744143,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1610",
+      "name": "股份制银行Ⅲ",
+      "type": "industry",
+      "ret": 0.0116,
+      "pop": -0.176753,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    }
+  ],
+  "concept_boards": [
+    {
+      "code": "BK1784",
+      "name": "中韩自贸区",
+      "type": "concept",
+      "ret": 0.0112,
+      "pop": -0.325284,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK0872",
+      "name": "青蒿素",
+      "type": "concept",
+      "ret": 0.0089,
+      "pop": -0.265871,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK0718",
+      "name": "证金持股",
+      "type": "concept",
+      "ret": 0.0062,
+      "pop": 0.357961,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1640",
+      "name": "价值股",
+      "type": "concept",
+      "ret": 0.0048,
+      "pop": 1.278856,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1641",
+      "name": "红利股",
+      "type": "concept",
+      "ret": 0.0034,
+      "pop": 1.486801,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1714",
+      "name": "金融地产风格",
+      "type": "concept",
+      "ret": 0.001,
+      "pop": 1.0115,
+      "persistence": 3,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK0967",
+      "name": "水产概念",
+      "type": "concept",
+      "ret": 0.0,
+      "pop": -0.265871,
+      "persistence": 0,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1121",
+      "name": "第四代半导体",
+      "type": "concept",
+      "ret": -0.0012,
+      "pop": -0.35499,
+      "persistence": 0,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1662",
+      "name": "权重股",
+      "type": "concept",
+      "ret": -0.0016,
+      "pop": 0.536199,
+      "persistence": 0,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": true,
+      "core_stocks": []
+    },
+    {
+      "code": "BK1017",
+      "name": "资源开采概念",
+      "type": "concept",
+      "ret": -0.0018,
+      "pop": -0.057927,
+      "persistence": 0,
+      "dispersion": null,
+      "breadth": null,
+      "score": NaN,
+      "stance": "AVOID",
+      "is_new": false,
+      "core_stocks": []
+    }
+  ],
+  "indices": {
+    "CSI100": {
+      "open": 378595.0,
+      "high": 380246.0,
+      "low": 375537.0,
+      "close": 377025.0,
+      "ret": -0.55,
+      "volume": 56486818.0,
+      "turnover": 187921373287.1
+    },
+    "HS300": {
+      "open": 394895.0,
+      "high": 396473.0,
+      "low": 391595.0,
+      "close": 393022.0,
+      "ret": -0.67,
+      "volume": 139790051.0,
+      "turnover": 354535681059.1
+    },
+    "CSI500": {
+      "open": 646776.0,
+      "high": 649044.0,
+      "low": 636281.0,
+      "close": 638001.0,
+      "ret": -1.62,
+      "volume": 113793626.0,
+      "turnover": 200718515061.2
+    },
+    "CSI1000": {
+      "open": 611532.0,
+      "high": 614741.0,
+      "low": 596919.0,
+      "close": 599710.0,
+      "ret": -2.21,
+      "volume": 172306270.0,
+      "turnover": 252351359856.8
+    },
+    "CSI2000": {
+      "open": 259997.0,
+      "high": 261743.0,
+      "low": 253290.0,
+      "close": 254426.0,
+      "ret": -2.44,
+      "volume": 240104576.0,
+      "turnover": 268310606888.0
+    },
+    "SHCOMP": {
+      "open": 359274.0,
+      "high": 360691.0,
+      "low": 356837.0,
+      "close": 357795.0,
+      "ret": -0.7,
+      "volume": 381922269.0,
+      "turnover": 572820234249.6
+    },
+    "hs300": {
+      "open": 394895.0,
+      "high": 396473.0,
+      "low": 391595.0,
+      "close": 393022.0,
+      "ret": -0.67,
+      "volume": 139790051.0,
+      "turnover": 354535681059.1
+    },
+    "csi1000": {
+      "open": 611532.0,
+      "high": 614741.0,
+      "low": 596919.0,
+      "close": 599710.0,
+      "ret": -2.21,
+      "volume": 172306270.0,
+      "turnover": 252351359856.8
+    },
+    "shcomp": {
+      "open": 359274.0,
+      "high": 360691.0,
+      "low": 356837.0,
+      "close": 357795.0,
+      "ret": -0.7,
+      "volume": 381922269.0,
+      "turnover": 572820234249.6
+    }
+  },
+  "market_indices": {
+    "SHCOMP": {
+      "name": "上证指数",
+      "open": 3592.74,
+      "high": 3606.91,
+      "low": 3568.37,
+      "close": 3577.78,
+      "ret": -0.007,
+      "volume": 382040781.0,
+      "turnover": 572985072975.6
+    },
+    "SZCOMP": {
+      "name": "深证成指",
+      "open": 10608.56,
+      "high": 10637.39,
+      "low": 10415.49,
+      "close": 10446.88,
+      "ret": -0.0164,
+      "volume": 506535072.0,
+      "turnover": 698406209585.419
+    },
+    "CYBZ": {
+      "name": "创业板指",
+      "open": 2286.33,
+      "high": 2290.3,
+      "low": 2222.1,
+      "close": 2228.82,
+      "ret": -0.0245,
+      "volume": 147275255.0,
+      "turnover": 316826977818.21
+    },
+    "KCB50": {
+      "name": "科创50",
+      "open": 1276.98,
+      "high": 1289.87,
+      "low": 1242.98,
+      "close": 1245.88,
+      "ret": -0.0269,
+      "volume": 9584787.0,
+      "turnover": 76587302163.0
+    },
+    "BJ50": {
+      "name": "北证50",
+      "open": 803.86,
+      "high": 808.98,
+      "low": 778.62,
+      "close": 781.77,
+      "ret": -0.0285,
+      "volume": 4836348.0,
+      "turnover": 7828627663.0
+    }
+  },
+  "disclaimer": "本页面仅为个人研究与技术演示，不构成投资建议。"
+}
